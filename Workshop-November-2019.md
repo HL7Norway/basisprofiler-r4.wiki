@@ -17,12 +17,12 @@ Sted: Radissson Blu Gardermoen
 Påmelding ved mail til undertegnede. Frist: 16.oktober. 
 
 
-Øyvind Aassve
-Senior rådgiver
-Divisjon styring og standardisering
-Avdeling arkitekturstyring og standarder
-Telefon: (+47) 970 84 662
-Mail: oyvind.aassve@ehelse.no
+**Øyvind Aassve**<br />
+Seniorrådgiver<br />
+Divisjon styring og standardisering<br />
+Avdeling arkitekturstyring og standarder<br />
+Telefon: (+47) 970 84 662<br />
+Mail: oyvind dot aassve at helse dot no<br />
 
-Direktoratet for e-helse
-ehelse.no
+Direktoratet for e-helse<br />
+[ehelse.no](https://www.ehelse.no)
